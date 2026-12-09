@@ -3,7 +3,5 @@ spring:
     name: kalendano
   jpa:
     hibernate:
-      ddl-auto:
-        validate
-    open-in-view:
-      false
+      ddl-auto: validate
+    open-in-view: false
